@@ -23,6 +23,15 @@ Lumina adalah dashboard demo untuk memantau pendapatan, pelanggan, trafik, dan t
 
 Fokus utamanya adalah UI yang rapi dan terasa hidup: grafik interaktif, filter yang benar-benar bekerja, command palette, serta umpan balik toast untuk setiap aksi.
 
+## Koleksi proyek
+
+| Proyek | Deskripsi | Demo |
+| --- | --- | --- |
+| **Lumina Dashboard** | Dashboard analitik keuangan — proyek ini | [Buka](https://antonocik.github.io/lumina-dashboard/) |
+| **NUSA** | Studio arsitektur & interior di Jakarta | [Buka](https://antonocik.github.io/NUSA/) |
+| **Nebula AI** | Studio kreatif berbasis AI: streaming jawaban, gambar, video, dan pustaka prompt | [Buka](https://antonocik.github.io/NebulaAI/) |
+| **Sahabat Belajar AI** | Teman belajar bertenaga AI untuk bertanya dan berlatih | [Buka](https://antonocik.github.io/sahabat-belajar-ai/) |
+
 ## Tangkapan layar
 
 | Tema gelap | Analitik |
